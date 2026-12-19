@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">相册扫码直通</string>
+    <string name="version_format">版本 %1$s</string>
+    <string name="about_title">简介</string>
+    <string name="about_text">本模块让 QQ / TIM 把相册里的二维码当成正常扫码，不再被相册检验拦截。无开关，激活即生效。</string>
+    <string name="usage_title">使用方法</string>
+    <string name="usage_text">1. 在 LSPosed 里激活本模块\n2. 作用域勾选 QQ / TIM\n3. 重启 QQ / TIM\n4. 在 QQ 里扫码登录时选择相册里的二维码图片</string>
+    <string name="thanks_title">致谢</string>
+    <string name="thanks_text">• QAuxiliary (github.com/cinit/QAuxiliary) —— 这个功能的想法来自它公开的功能列表，特此致谢；本模块的实现是独立编写的。\n• libxposed / LSPosed —— 提供 hook 框架。\n• QQ、TIM 是腾讯公司的产品，本模块与腾讯无关。</string>
+    <string name="license_title">开源许可</string>
+    <string name="license_summary">本模块以 GNU Affero 通用公共许可证第 3 版（AGPLv3）发布，完整许可文本见下方。</string>
+    <string name="license_load_failed">许可文本加载失败。</string>
+    <string name="risk_title">风险提示</string>
+    <string name="risk_text">相册扫码检验是 QQ 的一道安全措施：别人发来的二维码图片，扫了可能把对方设备登录进你的账号。不要扫来路不明的二维码图片。用模块改 QQ 行为有被 QQ 风控 / 冻结账号的风险，后果自负。</string>
+</resources>
